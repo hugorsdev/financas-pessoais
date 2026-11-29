@@ -1,0 +1,201 @@
+.topo {
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borda);
+}
+
+.navegacao {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+
+.marca {
+  font-weight: 700;
+  margin-right: auto;
+}
+
+.link {
+  text-decoration: none;
+  color: var(--suave);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.link[aria-current="page"] {
+  color: var(--texto);
+  border-color: var(--primaria);
+}
+
+.pagina {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 12px;
+}
+
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.cartao,
+.item,
+.formulario,
+.estado {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.rotulo,
+.detalhe {
+  color: var(--suave);
+  font-size: 0.875rem;
+}
+
+.valor {
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.positivo {
+  color: var(--positivo);
+}
+
+.negativo {
+  color: var(--negativo);
+}
+
+.lista {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.principal {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.lateral {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+
+.botao,
+.primario,
+.perigo {
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.primario {
+  background: var(--primaria);
+  border-color: var(--primaria);
+  color: var(--sobre-primaria);
+}
+
+.perigo {
+  color: var(--negativo);
+}
+
+.botao:disabled,
+.primario:disabled,
+.perigo:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.campo {
+  display: grid;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.campo input,
+.campo select {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 8px 10px;
+  min-width: 0;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.formulario h2,
+.formulario .acoes,
+.largo {
+  grid-column: 1 / -1;
+}
+
+.erro {
+  color: var(--negativo);
+}
+
+.estado {
+  color: var(--suave);
+  text-align: center;
+}
+
+.dialogo {
+  margin: auto;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--texto);
+}
+
+.dialogo::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+
+.dialogo p {
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
