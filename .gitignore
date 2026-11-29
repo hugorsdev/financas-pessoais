@@ -1,0 +1,24 @@
+# Editores e sistema
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências, builds e logs
+node_modules/
+dist/
+.next/
+coverage/
+*.log
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
